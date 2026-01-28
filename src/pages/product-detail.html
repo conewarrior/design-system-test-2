@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>상품 상세 - 선물하기 백오피스</title>
+  <link rel="stylesheet" href="/src/styles/main.css">
+</head>
+<body class="min-h-screen bg-slate-50">
+  <!-- Sidebar -->
+  <aside class="fixed left-0 top-0 h-full w-64 bg-white border-r border-border">
+    <div class="p-6">
+      <h1 class="text-xl font-bold text-foreground">선물하기 백오피스</h1>
+    </div>
+    <nav class="px-3">
+      <a href="/src/pages/category.html" class="flex items-center gap-3 px-3 py-2 text-sm font-medium text-muted-foreground hover:bg-accent hover:text-accent-foreground rounded-md transition-colors">
+        <span>1. 카테고리</span>
+      </a>
+      <a href="/src/pages/decoration.html" class="flex items-center gap-3 px-3 py-2 text-sm font-medium text-muted-foreground hover:bg-accent hover:text-accent-foreground rounded-md transition-colors">
+        <span>2. 선물 꾸미기</span>
+      </a>
+      <a href="/src/pages/product.html" class="flex items-center gap-3 px-3 py-2 text-sm font-medium text-primary bg-accent rounded-md transition-colors">
+        <span>3. 상품</span>
+      </a>
+      <a href="/src/pages/order.html" class="flex items-center gap-3 px-3 py-2 text-sm font-medium text-muted-foreground hover:bg-accent hover:text-accent-foreground rounded-md transition-colors">
+        <span>4. 주문</span>
+      </a>
+      <a href="/src/pages/banned-keyword.html" class="flex items-center gap-3 px-3 py-2 text-sm font-medium text-muted-foreground hover:bg-accent hover:text-accent-foreground rounded-md transition-colors">
+        <span>5. 금칙어 관리</span>
+      </a>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="ml-64 p-8">
+    <div class="max-w-5xl mx-auto">
+      <!-- Page Header -->
+      <div class="mb-8 flex items-center gap-4">
+        <a href="/src/pages/product.html" class="text-muted-foreground hover:text-foreground transition-colors">← 목록으로</a>
+        <h2 class="text-3xl font-bold text-foreground">상품 상세</h2>
+        <span class="inline-flex items-center px-3 py-1 rounded-md text-sm font-medium bg-muted text-muted-foreground">23415</span>
+      </div>
+
+      <!-- Visibility Toggle -->
+      <div class="bg-white rounded-lg border border-border p-6 mb-6 shadow-sm">
+        <div class="flex items-center gap-4">
+          <label class="text-sm font-medium text-foreground">노출여부</label>
+          <label class="flex items-center gap-2 cursor-pointer">
+            <div class="relative inline-flex h-6 w-11 items-center rounded-full bg-primary transition-colors">
+              <span class="inline-block h-4 w-4 transform rounded-full bg-white shadow-sm transition-transform translate-x-6"></span>
+            </div>
+            <span class="text-sm text-foreground font-medium">노출</span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Product Info -->
+      <div class="bg-white rounded-lg border border-border p-6 mb-6 shadow-sm">
+        <h3 class="text-lg font-semibold text-foreground mb-4">상품 정보</h3>
+        <div class="space-y-4">
+          <div class="grid grid-cols-3 gap-4 pb-4 border-b border-border">
+            <div>
+              <label class="block text-xs font-medium text-muted-foreground mb-1">브랜드명</label>
+              <p class="text-sm text-foreground">스타벅스</p>
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-muted-foreground mb-1">상품이미지</label>
+              <div class="w-16 h-16 bg-muted rounded flex items-center justify-center">
+                <span class="text-xs text-muted-foreground">이미지</span>
+              </div>
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-muted-foreground mb-1">상품명</label>
+              <p class="text-sm text-foreground">아이스 아메리카노 Tall</p>
+            </div>
+          </div>
+          <div class="grid grid-cols-3 gap-4 pb-4 border-b border-border">
+            <div>
+              <label class="block text-xs font-medium text-muted-foreground mb-1">기프티쇼 상품id</label>
+              <p class="text-sm text-foreground">12345</p>
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-muted-foreground mb-1">상품타입</label>
+              <p class="text-sm text-foreground">쿠폰</p>
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-muted-foreground mb-1">상세 상품타입</label>
+              <p class="text-sm text-foreground">커피</p>
+            </div>
+          </div>
+          <div class="grid grid-cols-3 gap-4 pb-4 border-b border-border">
+            <div>
+              <label class="block text-xs font-medium text-muted-foreground mb-1">취소 가능 여부</label>
+              <p class="text-sm text-foreground">Y</p>
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-muted-foreground mb-1">연장 가능 여부</label>
+              <p class="text-sm text-foreground">Y</p>
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-muted-foreground mb-1">환불 가능 여부</label>
+              <p class="text-sm text-foreground">Y</p>
+            </div>
+          </div>
+          <div class="grid grid-cols-3 gap-4 pb-4 border-b border-border">
+            <div>
+              <label class="block text-xs font-medium text-muted-foreground mb-1">공급사</label>
+              <p class="text-sm text-foreground">스타벅스</p>
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-muted-foreground mb-1">상품 교환 장소</label>
+              <p class="text-sm text-foreground">스타벅스</p>
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-muted-foreground mb-1">검색키워드</label>
+              <p class="text-sm text-foreground">스타벅스 아메리카노</p>
+            </div>
+          </div>
+          <div class="grid grid-cols-3 gap-4">
+            <div>
+              <label class="block text-xs font-medium text-muted-foreground mb-1">판매가</label>
+              <p class="text-sm font-semibold text-foreground">4,500원</p>
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-muted-foreground mb-1">정가</label>
+              <p class="text-sm text-foreground">4,500원</p>
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-muted-foreground mb-1">사용 유효기한</label>
+              <p class="text-sm text-foreground">90일</p>
+            </div>
+          </div>
+          <div>
+            <label class="block text-xs font-medium text-muted-foreground mb-1">판매 종료일</label>
+            <p class="text-sm text-foreground">-</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- MMS Preview (Optional) -->
+      <div class="bg-white rounded-lg border border-border p-6 shadow-sm">
+        <h3 class="text-lg font-semibold text-foreground mb-4">mms 미리보기</h3>
+        <div class="bg-muted rounded-lg p-12 text-center">
+          <p class="text-sm text-muted-foreground">MMS 미리보기 영역</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

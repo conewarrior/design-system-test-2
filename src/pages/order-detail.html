@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>주문 상세 - 선물하기 백오피스</title>
+  <link rel="stylesheet" href="/src/styles/main.css">
+</head>
+<body class="min-h-screen bg-slate-50">
+  <!-- Sidebar -->
+  <aside class="fixed left-0 top-0 h-full w-64 bg-white border-r border-border">
+    <div class="p-6">
+      <h1 class="text-xl font-bold text-foreground">선물하기 백오피스</h1>
+    </div>
+    <nav class="px-3">
+      <a href="/src/pages/category.html" class="flex items-center gap-3 px-3 py-2 text-sm font-medium text-muted-foreground hover:bg-accent hover:text-accent-foreground rounded-md transition-colors">
+        <span>1. 카테고리</span>
+      </a>
+      <a href="/src/pages/decoration.html" class="flex items-center gap-3 px-3 py-2 text-sm font-medium text-muted-foreground hover:bg-accent hover:text-accent-foreground rounded-md transition-colors">
+        <span>2. 선물 꾸미기</span>
+      </a>
+      <a href="/src/pages/product.html" class="flex items-center gap-3 px-3 py-2 text-sm font-medium text-muted-foreground hover:bg-accent hover:text-accent-foreground rounded-md transition-colors">
+        <span>3. 상품</span>
+      </a>
+      <a href="/src/pages/order.html" class="flex items-center gap-3 px-3 py-2 text-sm font-medium text-primary bg-accent rounded-md transition-colors">
+        <span>4. 주문</span>
+      </a>
+      <a href="/src/pages/banned-keyword.html" class="flex items-center gap-3 px-3 py-2 text-sm font-medium text-muted-foreground hover:bg-accent hover:text-accent-foreground rounded-md transition-colors">
+        <span>5. 금칙어 관리</span>
+      </a>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="ml-64 p-8">
+    <div class="max-w-5xl mx-auto">
+      <!-- Page Header -->
+      <div class="mb-8 flex items-center gap-4">
+        <a href="/src/pages/order.html" class="text-muted-foreground hover:text-foreground transition-colors">← 목록으로</a>
+        <h2 class="text-3xl font-bold text-foreground">주문 상세</h2>
+        <span class="inline-flex items-center px-3 py-1 rounded-md text-sm font-medium bg-muted text-muted-foreground">12345</span>
+      </div>
+
+      <!-- Status & Transaction ID -->
+      <div class="bg-white rounded-lg border border-border p-6 mb-6 shadow-sm">
+        <div class="flex items-center gap-8">
+          <div>
+            <label class="block text-sm font-medium text-muted-foreground mb-2">상태</label>
+            <span class="inline-flex items-center px-3 py-1.5 rounded-full text-sm font-medium bg-green-100 text-green-800">결제완료</span>
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-muted-foreground mb-2">거래 ID</label>
+            <p class="text-lg font-semibold text-foreground">2222</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Customer Info -->
+      <div class="bg-white rounded-lg border border-border p-6 mb-6 shadow-sm">
+        <h3 class="text-lg font-semibold text-foreground mb-4">주문 고객 정보</h3>
+        <div class="grid grid-cols-4 gap-4">
+          <div>
+            <label class="block text-xs font-medium text-muted-foreground mb-1">고객id</label>
+            <p class="text-sm text-foreground">45678</p>
+          </div>
+          <div>
+            <label class="block text-xs font-medium text-muted-foreground mb-1">고객명</label>
+            <p class="text-sm text-foreground">김고객</p>
+          </div>
+          <div>
+            <label class="block text-xs font-medium text-muted-foreground mb-1">이메일</label>
+            <p class="text-sm text-foreground">abc@nate.com</p>
+          </div>
+          <div>
+            <label class="block text-xs font-medium text-muted-foreground mb-1">전화번호</label>
+            <p class="text-sm text-foreground">010-0000-0000</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Payment Info -->
+      <div class="bg-white rounded-lg border border-border p-6 mb-6 shadow-sm">
+        <h3 class="text-lg font-semibold text-foreground mb-4">결제정보</h3>
+        <div class="space-y-4">
+          <div class="grid grid-cols-2 gap-4 pb-4 border-b border-border">
+            <div>
+              <label class="block text-xs font-medium text-muted-foreground mb-1">상품ID</label>
+              <p class="text-sm text-foreground">23415</p>
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-muted-foreground mb-1">상품명</label>
+              <p class="text-sm text-foreground">아이스 아메리카노 Tall</p>
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-4 pb-4 border-b border-border">
+            <div>
+              <label class="block text-xs font-medium text-muted-foreground mb-1">거래요청일시</label>
+              <p class="text-sm text-foreground">2025.12.13 13:22</p>
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-muted-foreground mb-1">거래 처리일시</label>
+              <p class="text-sm text-foreground">2025.12.13 13:23</p>
+            </div>
+          </div>
+          <div class="grid grid-cols-3 gap-4 pb-4 border-b border-border">
+            <div>
+              <label class="block text-xs font-medium text-muted-foreground mb-1">결제금액</label>
+              <p class="text-sm font-semibold text-foreground">4,500원</p>
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-muted-foreground mb-1">비과세금액</label>
+              <p class="text-sm text-foreground">4,500원</p>
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-muted-foreground mb-1">과세금액</label>
+              <p class="text-sm text-foreground">0원</p>
+            </div>
+          </div>
+          <div class="grid grid-cols-3 gap-4">
+            <div>
+              <label class="block text-xs font-medium text-muted-foreground mb-1">거래수단</label>
+              <p class="text-sm text-foreground">카드</p>
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-muted-foreground mb-1">PG사 거래번호</label>
+              <p class="text-sm text-foreground">xxxxxx</p>
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-muted-foreground mb-1">kt알파 거래번호</label>
+              <p class="text-sm text-foreground">yyyyyyy</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Recipient Info -->
+      <div class="bg-white rounded-lg border border-border p-6 mb-6 shadow-sm">
+        <h3 class="text-lg font-semibold text-foreground mb-4">수신자 정보</h3>
+        <div class="grid grid-cols-4 gap-4">
+          <div>
+            <label class="block text-xs font-medium text-muted-foreground mb-1">고객id</label>
+            <p class="text-sm text-foreground">44565</p>
+          </div>
+          <div>
+            <label class="block text-xs font-medium text-muted-foreground mb-1">고객명</label>
+            <p class="text-sm text-foreground">이수신</p>
+          </div>
+          <div>
+            <label class="block text-xs font-medium text-muted-foreground mb-1">이메일</label>
+            <p class="text-sm text-foreground">def@nate.com</p>
+          </div>
+          <div>
+            <label class="block text-xs font-medium text-muted-foreground mb-1">전화번호</label>
+            <p class="text-sm text-foreground">010-1111-1111</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Action Button -->
+      <div class="flex justify-end">
+        <button onclick="location.href='/src/pages/order-refund.html'" class="px-6 py-2.5 bg-primary text-primary-foreground rounded-md hover:bg-primary/90 transition-colors font-medium">
+          환불하기
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

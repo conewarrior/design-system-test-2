@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>환불 거래 생성 - 선물하기 백오피스</title>
+  <link rel="stylesheet" href="/src/styles/main.css">
+</head>
+<body class="min-h-screen bg-slate-50">
+  <!-- Sidebar -->
+  <aside class="fixed left-0 top-0 h-full w-64 bg-white border-r border-border">
+    <div class="p-6">
+      <h1 class="text-xl font-bold text-foreground">선물하기 백오피스</h1>
+    </div>
+    <nav class="px-3">
+      <a href="/src/pages/category.html" class="flex items-center gap-3 px-3 py-2 text-sm font-medium text-muted-foreground hover:bg-accent hover:text-accent-foreground rounded-md transition-colors">
+        <span>1. 카테고리</span>
+      </a>
+      <a href="/src/pages/decoration.html" class="flex items-center gap-3 px-3 py-2 text-sm font-medium text-muted-foreground hover:bg-accent hover:text-accent-foreground rounded-md transition-colors">
+        <span>2. 선물 꾸미기</span>
+      </a>
+      <a href="/src/pages/product.html" class="flex items-center gap-3 px-3 py-2 text-sm font-medium text-muted-foreground hover:bg-accent hover:text-accent-foreground rounded-md transition-colors">
+        <span>3. 상품</span>
+      </a>
+      <a href="/src/pages/order.html" class="flex items-center gap-3 px-3 py-2 text-sm font-medium text-primary bg-accent rounded-md transition-colors">
+        <span>4. 주문</span>
+      </a>
+      <a href="/src/pages/banned-keyword.html" class="flex items-center gap-3 px-3 py-2 text-sm font-medium text-muted-foreground hover:bg-accent hover:text-accent-foreground rounded-md transition-colors">
+        <span>5. 금칙어 관리</span>
+      </a>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="ml-64 p-8">
+    <div class="max-w-4xl mx-auto">
+      <!-- Page Header -->
+      <div class="mb-8 flex items-center gap-4">
+        <a href="/src/pages/order-detail.html" class="text-muted-foreground hover:text-foreground transition-colors">← 주문상세로</a>
+        <h2 class="text-3xl font-bold text-foreground">환불 거래 생성</h2>
+      </div>
+
+      <!-- Customer Info -->
+      <div class="bg-white rounded-lg border border-border p-6 mb-6 shadow-sm">
+        <h3 class="text-lg font-semibold text-foreground mb-4">주문 고객 정보</h3>
+        <div class="grid grid-cols-4 gap-4">
+          <div>
+            <label class="block text-xs font-medium text-muted-foreground mb-1">고객id</label>
+            <p class="text-sm text-foreground">45678</p>
+          </div>
+          <div>
+            <label class="block text-xs font-medium text-muted-foreground mb-1">고객명</label>
+            <p class="text-sm text-foreground">김고객</p>
+          </div>
+          <div>
+            <label class="block text-xs font-medium text-muted-foreground mb-1">이메일</label>
+            <p class="text-sm text-foreground">abc@nate.com</p>
+          </div>
+          <div>
+            <label class="block text-xs font-medium text-muted-foreground mb-1">전화번호</label>
+            <p class="text-sm text-foreground">010-0000-0000</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Refund Product -->
+      <div class="bg-white rounded-lg border border-border p-6 mb-6 shadow-sm">
+        <h3 class="text-lg font-semibold text-foreground mb-4">환불 상품</h3>
+        <div class="grid grid-cols-3 gap-4">
+          <div>
+            <label class="block text-xs font-medium text-muted-foreground mb-1">상품명</label>
+            <p class="text-sm text-foreground">아이스 아메리카노 Tall</p>
+          </div>
+          <div>
+            <label class="block text-xs font-medium text-muted-foreground mb-1">결제금액</label>
+            <p class="text-sm font-semibold text-foreground">4,500원</p>
+          </div>
+          <div>
+            <label class="block text-xs font-medium text-muted-foreground mb-1">결제수단</label>
+            <p class="text-sm text-foreground">카드</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Refund Reason -->
+      <div class="bg-white rounded-lg border border-border p-6 mb-6 shadow-sm">
+        <h3 class="text-lg font-semibold text-foreground mb-4">환불 사유 <span class="text-destructive">*</span></h3>
+        <input type="text" maxlength="20" placeholder="환불 사유를 입력하세요 (최대 20자)" class="w-full px-3 py-2 border border-input rounded-md bg-background text-sm focus:outline-none focus:ring-2 focus:ring-ring">
+        <p class="mt-2 text-xs text-muted-foreground">공백 포함 20자까지 입력 가능합니다.</p>
+      </div>
+
+      <!-- Virtual Account Refund (Conditional) -->
+      <div class="bg-white rounded-lg border border-border p-6 mb-6 shadow-sm opacity-50">
+        <h3 class="text-lg font-semibold text-foreground mb-4">가상 계좌 환불</h3>
+        <p class="text-sm text-muted-foreground mb-4">결제수단이 무통장입금 또는 가상계좌인 경우에만 입력합니다.</p>
+        <div class="grid grid-cols-3 gap-4">
+          <div>
+            <label class="block text-xs font-medium text-muted-foreground mb-2">은행명</label>
+            <select disabled class="w-full px-3 py-2 border border-input rounded-md bg-muted text-sm">
+              <option>선택</option>
+              <option>국민은행</option>
+              <option>신한은행</option>
+              <option>우리은행</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-medium text-muted-foreground mb-2">계좌번호</label>
+            <input type="text" disabled placeholder="계좌번호" class="w-full px-3 py-2 border border-input rounded-md bg-muted text-sm">
+          </div>
+          <div>
+            <label class="block text-xs font-medium text-muted-foreground mb-2">예금주명</label>
+            <input type="text" disabled placeholder="예금주명" class="w-full px-3 py-2 border border-input rounded-md bg-muted text-sm">
+          </div>
+        </div>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="flex justify-end gap-3">
+        <button onclick="location.href='/src/pages/order-detail.html'" class="px-6 py-2.5 border border-border rounded-md bg-white hover:bg-accent transition-colors font-medium">
+          취소
+        </button>
+        <button class="px-6 py-2.5 bg-primary text-primary-foreground rounded-md hover:bg-primary/90 transition-colors font-medium">
+          환불하기
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>선물하기 백오피스</title>
+  <link rel="stylesheet" href="/src/styles/main.css">
+</head>
+<body class="min-h-screen bg-slate-50">
+  <!-- Sidebar -->
+  <aside class="fixed left-0 top-0 h-full w-64 bg-white border-r border-border">
+    <div class="p-6">
+      <h1 class="text-xl font-bold text-foreground">선물하기 백오피스</h1>
+    </div>
+    <nav class="px-3">
+      <a href="/src/pages/category.html" class="flex items-center gap-3 px-3 py-2 text-sm font-medium text-muted-foreground hover:bg-accent hover:text-accent-foreground rounded-md transition-colors">
+        <span>1. 카테고리</span>
+      </a>
+      <a href="/src/pages/decoration.html" class="flex items-center gap-3 px-3 py-2 text-sm font-medium text-muted-foreground hover:bg-accent hover:text-accent-foreground rounded-md transition-colors">
+        <span>2. 선물 꾸미기</span>
+      </a>
+      <a href="/src/pages/product.html" class="flex items-center gap-3 px-3 py-2 text-sm font-medium text-muted-foreground hover:bg-accent hover:text-accent-foreground rounded-md transition-colors">
+        <span>3. 상품</span>
+      </a>
+      <a href="/src/pages/order.html" class="flex items-center gap-3 px-3 py-2 text-sm font-medium text-primary bg-accent rounded-md transition-colors">
+        <span>4. 주문</span>
+      </a>
+      <a href="/src/pages/banned-keyword.html" class="flex items-center gap-3 px-3 py-2 text-sm font-medium text-muted-foreground hover:bg-accent hover:text-accent-foreground rounded-md transition-colors">
+        <span>5. 금칙어 관리</span>
+      </a>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="ml-64 p-8">
+    <div class="max-w-7xl mx-auto">
+      <h2 class="text-3xl font-bold mb-6">대시보드</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="bg-white p-6 rounded-lg border border-border shadow-sm">
+          <h3 class="text-sm font-medium text-muted-foreground mb-2">전체 주문</h3>
+          <p class="text-3xl font-bold">1,234</p>
+        </div>
+        <div class="bg-white p-6 rounded-lg border border-border shadow-sm">
+          <h3 class="text-sm font-medium text-muted-foreground mb-2">전체 상품</h3>
+          <p class="text-3xl font-bold">567</p>
+        </div>
+        <div class="bg-white p-6 rounded-lg border border-border shadow-sm">
+          <h3 class="text-sm font-medium text-muted-foreground mb-2">오늘 주문</h3>
+          <p class="text-3xl font-bold">89</p>
+        </div>
+        <div class="bg-white p-6 rounded-lg border border-border shadow-sm">
+          <h3 class="text-sm font-medium text-muted-foreground mb-2">환불 대기</h3>
+          <p class="text-3xl font-bold">12</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

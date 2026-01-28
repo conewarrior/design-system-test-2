@@ -1,0 +1,58 @@
+{
+  "version": "2.0",
+  "lastUpdated": "2026-01-28T01:43:12.285Z",
+  "activeFeatures": [
+    "design-system-test-2"
+  ],
+  "primaryFeature": "design-system-test-2",
+  "features": {
+    "design-system-test-2": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-01-28T01:33:11.661Z",
+        "lastUpdated": "2026-01-28T01:33:35.561Z"
+      }
+    }
+  },
+  "pipeline": {
+    "currentPhase": 1,
+    "level": "Dynamic",
+    "phaseHistory": []
+  },
+  "session": {
+    "startedAt": "2026-01-28T01:03:42.580Z",
+    "onboardingCompleted": false,
+    "lastActivity": "2026-01-28T01:43:12.285Z"
+  },
+  "history": [
+    {
+      "timestamp": "2026-01-28T01:33:11.661Z",
+      "feature": "design-system-test-2",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-01-28T01:33:11.800Z",
+      "feature": "design-system-test-2",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-01-28T01:33:11.939Z",
+      "feature": "design-system-test-2",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-01-28T01:33:35.561Z",
+      "feature": "design-system-test-2",
+      "phase": "do",
+      "action": "updated"
+    }
+  ]
+}

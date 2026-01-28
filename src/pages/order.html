@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>주문 - 선물하기 백오피스</title>
+  <link rel="stylesheet" href="/src/styles/main.css">
+</head>
+<body class="min-h-screen bg-slate-50">
+  <!-- Sidebar -->
+  <aside class="fixed left-0 top-0 h-full w-64 bg-white border-r border-border">
+    <div class="p-6">
+      <h1 class="text-xl font-bold text-foreground">선물하기 백오피스</h1>
+    </div>
+    <nav class="px-3">
+      <a href="/src/pages/category.html" class="flex items-center gap-3 px-3 py-2 text-sm font-medium text-muted-foreground hover:bg-accent hover:text-accent-foreground rounded-md transition-colors">
+        <span>1. 카테고리</span>
+      </a>
+      <a href="/src/pages/decoration.html" class="flex items-center gap-3 px-3 py-2 text-sm font-medium text-muted-foreground hover:bg-accent hover:text-accent-foreground rounded-md transition-colors">
+        <span>2. 선물 꾸미기</span>
+      </a>
+      <a href="/src/pages/product.html" class="flex items-center gap-3 px-3 py-2 text-sm font-medium text-muted-foreground hover:bg-accent hover:text-accent-foreground rounded-md transition-colors">
+        <span>3. 상품</span>
+      </a>
+      <a href="/src/pages/order.html" class="flex items-center gap-3 px-3 py-2 text-sm font-medium text-primary bg-accent rounded-md transition-colors">
+        <span>4. 주문</span>
+      </a>
+      <a href="/src/pages/banned-keyword.html" class="flex items-center gap-3 px-3 py-2 text-sm font-medium text-muted-foreground hover:bg-accent hover:text-accent-foreground rounded-md transition-colors">
+        <span>5. 금칙어 관리</span>
+      </a>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="ml-64 p-8">
+    <div class="max-w-7xl mx-auto">
+      <!-- Page Header -->
+      <div class="mb-8">
+        <h2 class="text-3xl font-bold text-foreground">주문</h2>
+      </div>
+
+      <!-- Search Filter -->
+      <div class="bg-white rounded-lg border border-border p-6 mb-6 shadow-sm">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-4">
+          <div>
+            <label class="block text-sm font-medium text-foreground mb-2">상태</label>
+            <select class="w-full px-3 py-2 border border-input rounded-md bg-background text-sm focus:outline-none focus:ring-2 focus:ring-ring">
+              <option>전체</option>
+              <option>대기</option>
+              <option>결제완료</option>
+              <option>결제취소</option>
+              <option>환불완료</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-foreground mb-2">주문id</label>
+            <input type="text" placeholder="주문id" class="w-full px-3 py-2 border border-input rounded-md bg-background text-sm focus:outline-none focus:ring-2 focus:ring-ring">
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-foreground mb-2">거래id</label>
+            <div class="flex gap-2">
+              <select class="px-3 py-2 border border-input rounded-md bg-background text-sm focus:outline-none focus:ring-2 focus:ring-ring">
+                <option>거래id</option>
+                <option>PG사 거래번호</option>
+                <option>기프티쇼 거래번호</option>
+              </select>
+              <input type="text" class="flex-1 px-3 py-2 border border-input rounded-md bg-background text-sm focus:outline-none focus:ring-2 focus:ring-ring">
+            </div>
+          </div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-4">
+          <div>
+            <label class="block text-sm font-medium text-foreground mb-2">상품id</label>
+            <input type="text" placeholder="상품id" class="w-full px-3 py-2 border border-input rounded-md bg-background text-sm focus:outline-none focus:ring-2 focus:ring-ring">
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-foreground mb-2">유저id</label>
+            <input type="text" placeholder="유저id" class="w-full px-3 py-2 border border-input rounded-md bg-background text-sm focus:outline-none focus:ring-2 focus:ring-ring">
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-foreground mb-2">거래일시</label>
+            <div class="flex gap-2">
+              <input type="date" class="flex-1 px-3 py-2 border border-input rounded-md bg-background text-sm focus:outline-none focus:ring-2 focus:ring-ring">
+              <span class="flex items-center text-muted-foreground">~</span>
+              <input type="date" class="flex-1 px-3 py-2 border border-input rounded-md bg-background text-sm focus:outline-none focus:ring-2 focus:ring-ring">
+            </div>
+          </div>
+        </div>
+        <div class="flex gap-2 mb-4">
+          <button class="px-3 py-1.5 text-xs border border-border rounded-md bg-background hover:bg-accent transition-colors">오늘</button>
+          <button class="px-3 py-1.5 text-xs border border-border rounded-md bg-background hover:bg-accent transition-colors">어제</button>
+          <button class="px-3 py-1.5 text-xs border border-border rounded-md bg-background hover:bg-accent transition-colors">이번달</button>
+          <button class="px-3 py-1.5 text-xs border border-border rounded-md bg-background hover:bg-accent transition-colors">지난달</button>
+        </div>
+        <div class="flex justify-end gap-2">
+          <button class="px-4 py-2 text-sm border border-border rounded-md bg-background hover:bg-accent transition-colors">초기화</button>
+          <button class="px-4 py-2 text-sm bg-primary text-primary-foreground rounded-md hover:bg-primary/90 transition-colors">검색</button>
+        </div>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="flex justify-end mb-4">
+        <button class="px-4 py-2 text-sm border border-border rounded-md bg-white hover:bg-accent transition-colors">엑셀 다운로드</button>
+      </div>
+
+      <!-- Table -->
+      <div class="bg-white rounded-lg border border-border shadow-sm overflow-hidden">
+        <div class="overflow-x-auto">
+          <table class="w-full">
+            <thead class="bg-muted">
+              <tr>
+                <th class="px-4 py-3 text-left text-xs font-medium text-muted-foreground uppercase tracking-wider">주문ID</th>
+                <th class="px-4 py-3 text-left text-xs font-medium text-muted-foreground uppercase tracking-wider">상태</th>
+                <th class="px-4 py-3 text-left text-xs font-medium text-muted-foreground uppercase tracking-wider">상품ID</th>
+                <th class="px-4 py-3 text-left text-xs font-medium text-muted-foreground uppercase tracking-wider">상품명</th>
+                <th class="px-4 py-3 text-left text-xs font-medium text-muted-foreground uppercase tracking-wider">유저ID</th>
+                <th class="px-4 py-3 text-left text-xs font-medium text-muted-foreground uppercase tracking-wider">결제수단</th>
+                <th class="px-4 py-3 text-right text-xs font-medium text-muted-foreground uppercase tracking-wider">결제금액</th>
+                <th class="px-4 py-3 text-left text-xs font-medium text-muted-foreground uppercase tracking-wider">거래요청일시</th>
+                <th class="px-4 py-3 text-left text-xs font-medium text-muted-foreground uppercase tracking-wider">거래처리일시</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-border">
+              <tr class="hover:bg-muted/50 cursor-pointer transition-colors" onclick="location.href='/src/pages/order-detail.html'">
+                <td class="px-4 py-3 text-sm text-foreground">12345</td>
+                <td class="px-4 py-3 text-sm">
+                  <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-green-100 text-green-800">결제완료</span>
+                </td>
+                <td class="px-4 py-3 text-sm text-foreground">2222</td>
+                <td class="px-4 py-3 text-sm text-foreground">아이스 아메리카노 Tall</td>
+                <td class="px-4 py-3 text-sm text-foreground">K11462</td>
+                <td class="px-4 py-3 text-sm text-foreground">카드</td>
+                <td class="px-4 py-3 text-sm text-foreground text-right">4,500원</td>
+                <td class="px-4 py-3 text-sm text-muted-foreground">2025.12.13 13:22</td>
+                <td class="px-4 py-3 text-sm text-muted-foreground">2025.12.13 13:22</td>
+              </tr>
+              <tr class="hover:bg-muted/50 cursor-pointer transition-colors" onclick="location.href='/src/pages/order-detail.html'">
+                <td class="px-4 py-3 text-sm text-foreground">12346</td>
+                <td class="px-4 py-3 text-sm">
+                  <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-blue-100 text-blue-800">환불완료</span>
+                </td>
+                <td class="px-4 py-3 text-sm text-foreground">2223</td>
+                <td class="px-4 py-3 text-sm text-foreground">빅맥세트</td>
+                <td class="px-4 py-3 text-sm text-foreground">K11463</td>
+                <td class="px-4 py-3 text-sm text-foreground">카드</td>
+                <td class="px-4 py-3 text-sm text-foreground text-right">8,900원</td>
+                <td class="px-4 py-3 text-sm text-muted-foreground">2025.12.14 10:00</td>
+                <td class="px-4 py-3 text-sm text-muted-foreground">2025.12.14 10:05</td>
+              </tr>
+              <tr class="hover:bg-muted/50 cursor-pointer transition-colors" onclick="location.href='/src/pages/order-detail.html'">
+                <td class="px-4 py-3 text-sm text-foreground">12347</td>
+                <td class="px-4 py-3 text-sm">
+                  <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-red-100 text-red-800">결제취소</span>
+                </td>
+                <td class="px-4 py-3 text-sm text-foreground">2224</td>
+                <td class="px-4 py-3 text-sm text-foreground">영화관람권</td>
+                <td class="px-4 py-3 text-sm text-foreground">K11464</td>
+                <td class="px-4 py-3 text-sm text-foreground">가상계좌</td>
+                <td class="px-4 py-3 text-sm text-foreground text-right">12,000원</td>
+                <td class="px-4 py-3 text-sm text-muted-foreground">2025.12.15 09:30</td>
+                <td class="px-4 py-3 text-sm text-muted-foreground">2025.12.15 09:30</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Pagination -->
+      <div class="mt-6 flex justify-center">
+        <nav class="inline-flex rounded-md shadow-sm -space-x-px" aria-label="Pagination">
+          <button class="relative inline-flex items-center px-2 py-2 rounded-l-md border border-border bg-white text-sm font-medium text-muted-foreground hover:bg-accent">
+            이전
+          </button>
+          <button class="relative inline-flex items-center px-4 py-2 border border-border bg-primary text-primary-foreground text-sm font-medium">
+            1
+          </button>
+          <button class="relative inline-flex items-center px-4 py-2 border border-border bg-white text-sm font-medium text-foreground hover:bg-accent">
+            2
+          </button>
+          <button class="relative inline-flex items-center px-4 py-2 border border-border bg-white text-sm font-medium text-foreground hover:bg-accent">
+            3
+          </button>
+          <button class="relative inline-flex items-center px-2 py-2 rounded-r-md border border-border bg-white text-sm font-medium text-muted-foreground hover:bg-accent">
+            다음
+          </button>
+        </nav>
+      </div>
+    </div>
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
